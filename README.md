@@ -14,14 +14,20 @@ I set up three kinds of movement:
 - Continuous move, using the left joystick
 - Snap turn, using the right joystick, with continuous turn.
 - Teleportation, using a teleport ray, with both teleport areas and teleport anchors.
-Extension: A functioning clock to work with my timezone. 
+Extension: A functioning clock to work with my timezone.
+<img width="397" height="362" alt="image" src="https://github.com/user-attachments/assets/8aa5b723-40bb-4054-b551-b0c6d7003882" />
+
  
 
 ## 4. Grabbable Objects
 I added the XR Grab Interactable component to objects so they could be picked up, thrown and dropped. I tried out the different movement types (Instantaneous, Kinematic and Velocity Tracking). I also added attach transforms so things sat naturally in the hand. Instantaneous follows the hand tightly but goes through walls. Velocity Tracking has good physics but lags a little.
+<img width="416" height="378" alt="image" src="https://github.com/user-attachments/assets/c954e572-2a81-4b57-a4f3-5f2931ec484b" />
+
  
 ## 5. Sockets
 Sockets are XR Socket Interactors that hold the interactable once it's dropped. I made a socket that only accepts certain objects by using Interaction Layer Masks. Then I used the socket's Select Entered event to set off when the right object went in. The sockets were fun to use and using the hats to place on your head and onto the hanger was a great learning experience for virtual reality. 
+<img width="520" height="387" alt="image" src="https://github.com/user-attachments/assets/58fb33f2-c85b-47af-a379-b7b4ffedd373" />
+
  
 ## 6. Audio and Haptics
 I added sound and controller vibration:
